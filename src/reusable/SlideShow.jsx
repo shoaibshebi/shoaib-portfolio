@@ -1,6 +1,10 @@
 import { motion } from "framer-motion";
-import Slider from "react-slick";
-import MagicSliderDots from "react-magic-slider-dots";
+import SliderModule from "react-slick";
+import MagicSliderDotsModule from "react-magic-slider-dots";
+
+// CJS interop: Vite 8 can hand back the module object instead of the component
+const Slider = SliderModule.default ?? SliderModule;
+const MagicSliderDots = MagicSliderDotsModule.default ?? MagicSliderDotsModule;
 
 import { fadeIn, staggerContainer, zoomIn } from "../utils/motion";
 import CapsuleComp from "./CapsuleComp";
